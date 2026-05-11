@@ -1,6 +1,16 @@
 # LLM Engineer Roadmap 2026
 
-> The opinionated reading list, interview-question bank, and architecture guide for engineers shipping LLM-powered products in 2026.
+> *The opinionated reading list, interview-question bank, and architecture guide for engineers shipping LLM-powered products in 2026.*
+
+![demo](docs/demo.gif)
+
+<p align="left">
+  <a href="https://github.com/krish9219/llm-engineer-roadmap-2026/stargazers"><img src="https://img.shields.io/github/stars/krish9219/llm-engineer-roadmap-2026?style=flat-square&color=22d3ee" alt="stars"></a>
+  <a href="https://github.com/krish9219/llm-engineer-roadmap-2026/blob/main/LICENSE"><img src="https://img.shields.io/github/license/krish9219/llm-engineer-roadmap-2026?style=flat-square&color=a3e635" alt="license"></a>
+  <img src="https://img.shields.io/badge/topics-9-7c3aed?style=flat-square" alt="topics">
+  <img src="https://img.shields.io/badge/questions-25+-fb7185?style=flat-square" alt="questions">
+  <img src="https://img.shields.io/badge/last%20updated-May%202026-facc15?style=flat-square" alt="updated">
+</p>
 
 This is not a list of papers. It's the curriculum I wish I had when I started shipping LLM features in production. Every section answers two questions: **what do you actually need to know**, and **what will an interviewer ask about it**.
 
